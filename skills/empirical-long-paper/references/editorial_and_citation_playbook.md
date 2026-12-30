@@ -80,3 +80,31 @@ Split dense block table notes into short, scannable labeled paragraphs (using `*
 | Residualization & within-group *p*-values | `*Decomposition.*` | `*斜率分解：*` |
 
 **Heading discipline:** Keep **only 1–2 question-mark headings** across the entire paper (reserved for the signature puzzle section, e.g., *`5.1. Do provisions and loan quality disclosures still improve forecasts?`*); use concise declarative headings elsewhere.
+
+---
+
+## 6. Evidence Ledger & De-Nationalized So-What Gate
+
+1. **De-nationalized So-What Gate**: Before rewriting the title, introduction, or conclusions, state the paper's core theoretical friction in one sentence **without** country names, policy acronyms, or accounting codes (e.g., *"how restricting a multi-purpose intermediation channel reshapes the mapping from current impairment signals to near-term realizations"*). Treat the country/reform as the empirical laboratory, not the contribution itself.
+2. **6-Tier Claim Ledger**: Maintain a compact ledger while revising so prose strength never outruns identification:
+
+| Claim Tier | Allowed Prose Framing |
+| :--- | :--- |
+| **1. Primary identified** | Core causal or DiD-identified shift with verified pre-trends and small-cluster inference |
+| **2. Associated adjustment** | Co-moving response under the same design (*"accompanies"*, *"co-moves with"*) |
+| **3. Heterogeneity** | Theory-led subgroup or interaction pattern (state pooled contrast *p*-value explicitly) |
+| **4. Mechanism or boundary** | Channel separation or informative null; never call a proxy "mediation" without mediation ID |
+| **5. Appendix-only** | Low-coverage, imprecise, or sensitivity diagnostics delimiting rival stories |
+| **6. Do not use** | Mismatched treatment, unresolved lineage, or failed pre-trend/balance diagnostics |
+
+3. **Invisible-Audience Rule**: Treat referee rubrics and journal checklists as background constraints—satisfy them through structure, evidence, and omissions rather than narrating *"to address potential referee concerns..."* or *"this section is included to prove..."*.
+
+---
+
+## 7. Precision Prose, Continuity & Self-Audit Hygiene
+
+1. **Economic-actor subjects**: Start empirical result paragraphs with what banks, borrowers, or analysts *do*, not with *"The coefficient..."* or *"The indicator..."*. Keep test statistics and *p*-values in tables/notes unless the statistic itself is the finding.
+2. **Inter-section two-question handshake**: At the end of every section, verify: (a) which question raised by the previous section was answered here, and (b) which unresolved question hands off cleanly to the next section.
+3. **No synonym cycling & no generic background**: Lock **one** consistent term per theoretical construct (do not swap `borrowers` → `firms` → `clients` → `entities` for stylistic variety). Cut or compress any paragraph that could appear unchanged in another paper on the same topic unless it supplies a required definition or procedure.
+4. **Sign & CI reversal discipline**: When reversing a contrast (`A - B` vs. `B - A`), negate the point estimate and invert `[a, b]` to `[-b, -a]`; never reconstruct exact differences or significance from rounded table columns.
+5. **Paper-blind pre-commitment self-audit**: Before running a final quality check or mock referee pass, list the required identification, channel, and robustness criteria *without* looking at the draft, then score the draft against those pre-committed criteria to prevent post-hoc rationalization.

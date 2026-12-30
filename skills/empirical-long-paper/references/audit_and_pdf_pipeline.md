@@ -37,6 +37,7 @@ Run a single Python check script over `EN MD`, `EN HTML`, `Online Appendix MD`, 
 2. **Zero translationese**: Use natural, concise Chinese finance-journal prose with active subjects and varied sentence length. Keep exact analytical concepts and every numerical detail identical.
 3. **Keep English references verbatim** so cross-referencing with the English master and `Online Appendix` remains unambiguous.
 4. **Uniform Chinese citation formatting**: Use Chinese enumeration commas (`、`) and `和` inside narrative prose (e.g., `He、Jin 和 Wu（2025）`), matching fullwidth Chinese parentheses `（...）` around inline citations while keeping APA English punctuation inside parenthetical author-year lists (e.g., `（Chen et al., 2018; Huang, Chen, & Lu, 2026）`).
+5. **Chinese translation-smell cleanup & scope-separated acronyms**: Eliminate excess `的`, unnecessary `被` passives, `进行 + 动词`, `在……的同时`, `使得……成为可能`, and long English-style pre-modifying clauses. Check acronym definitions separately across three independent scopes (English Abstract, Chinese Abstract, and Body), ensuring first-use definition once per scope.
 
 ---
 
